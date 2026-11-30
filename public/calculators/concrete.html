@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Concrete Calculator UK: How Much Concrete Do I Need? | TheGo2Guys</title><meta name="description" content="How much concrete do you need? Enter the size of your slab, shed base, basement floor or footing to get m³ of ready-mix, tonnes, cubic yards, or bags of cement, sand and gravel."><link rel="canonical" href="https://thego2guys.uk/calculators/concrete"><meta property="og:title" content="Concrete Calculator UK: How Much Concrete Do I Need? | TheGo2Guys"><meta property="og:description" content="How much concrete do you need? Enter the size of your slab, shed base, basement floor or footing to get m³ of ready-mix, tonnes, cubic yards, or bags of cement, sand and gravel."><meta property="og:url" content="https://thego2guys.uk/calculators/concrete"><meta property="og:type" content="website"><meta property="og:site_name" content="TheGo2Guys"><meta property="og:image" content="https://thego2guys.uk/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1f4636"><link rel="preload" href="/fonts/libre-caslon-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" type="image/png" sizes="180x180" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/styles.css"><script>document.documentElement.className="js";window.__name=window.__name||function(f){return f}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much concrete do I need for a 10m² slab?","acceptedAnswer":{"@type":"Answer","text":"At 100mm thick, a 10m² slab needs 1m³ of concrete, or about 1.05m³ with 5% wastage. At 150mm thick it needs 1.5m³, or about 1.6m³ with wastage."}},{"@type":"Question","name":"How do I calculate concrete in cubic metres?","acceptedAnswer":{"@type":"Answer","text":"Multiply the length by the width by the depth, all in metres. A 4m x 3m slab at 100mm (0.1m) deep is 4 x 3 x 0.1 = 1.2m³. Add 5 to 10% for wastage and uneven ground."}},{"@type":"Question","name":"How many bags of cement for 1m³ of concrete?","acceptedAnswer":{"@type":"Answer","text":"For a general-purpose 1:2:4 mix, about 13 bags of 25kg cement, with roughly 0.7 tonnes of sharp sand and 1.3 tonnes of 20mm gravel, or about 2 tonnes of all-in ballast."}},{"@type":"Question","name":"What is a yard of concrete in m³?","acceptedAnswer":{"@type":"Answer","text":"One cubic yard is about 0.76m³, and one cubic metre is about 1.31 cubic yards. UK suppliers sell ready-mix by the cubic metre."}},{"@type":"Question","name":"How thick should a shed base be?","acceptedAnswer":{"@type":"Answer","text":"For most garden sheds, 75 to 100mm of concrete on 75 to 100mm of compacted hardcore. Use the thicker end for large or heavy sheds and workshops."}},{"@type":"Question","name":"Is it cheaper to mix concrete yourself or order ready-mix?","acceptedAnswer":{"@type":"Answer","text":"For small jobs under about 1m³, mixing by hand or with a hired mixer is usually cheaper. Above that, ready-mix normally works out cheaper once you allow for labour, and it gives a more consistent pour."}}]}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap bar"><a href="/" class="logo" aria-label="TheGo2Guys home"><span class="logo-mark" aria-hidden="true">G2G</span><span class="logo-text"><span class="logo-word">TheGo2Guys</span><small>Construction estimating</small></span></a><ul class="nav-links" id="navLinks"><li><a href="/#services">Services</a></li><li><a href="/#recent">Selected work</a></li><li><a href="/#pricing">Fees</a></li><li><a href="/resources">Resources</a></li><li><a href="/about">About</a></li><li><a href="tel:01516621274">0151 662 1274</a></li><li><a href="/quote" class="nav-cta">Request a quote</a></li></ul><button class="menu-btn" type="button" aria-controls="navLinks" onclick="document.getElementById('navLinks').classList.toggle('open')">Menu</button></div></header><main id="main"><section class="page-hero"><div class="container"><p class="crumbs"><a href="/">Home</a> / <a href="/calculators">Calculators</a> / <a href="/calculators/concrete">Concrete</a></p><h1>Concrete calculator: how much concrete do I need?</h1><p class="lede">Enter the length, width and depth of your slab, shed base, basement floor or footing. You get the volume in m³ to order as ready-mix, or the bags to mix on site.</p></div></section><section class="plain"><div class="container tool-grid"><form class="calc" id="calc" onsubmit="return false"><h2>Your pour</h2>
+<div class="form-group"><label for="shape">What are you pouring?</label><select id="shape"><option value="slab">Slab, patio or driveway</option><option value="shed">Shed base</option><option value="basement">Basement floor slab</option><option value="trench">Trench-fill footing</option></select></div>
+<div class="form-row"><div class="form-group"><label for="len">Length (m)</label><input id="len" type="number" inputmode="decimal" min="0" step="0.01" value="4"><p class="form-hint" id="len-hint">Length of the slab.</p></div><div class="form-group"><label for="wid" id="wid-label">Width (m)</label><input id="wid" type="number" inputmode="decimal" min="0" step="0.01" value="4"></div></div>
+<div class="form-row"><div class="form-group"><label for="dep">Depth (mm)</label><input id="dep" type="number" inputmode="decimal" min="0" step="5" value="150"></div><div class="form-group"><label for="waste">Wastage (%)</label><input id="waste" type="number" inputmode="decimal" min="0" max="50" step="1" value="5"></div></div>
+</form>
+<div class="calc-out" aria-live="polite"><h2>You'll need about</h2><dl class="out-list">
+<div class="big"><dt>Concrete volume</dt><dd id="o-vol">&ndash;</dd></div>
+<div><dt>Ready-mix to order</dt><dd id="o-order">&ndash;</dd></div>
+<div><dt>Weight (approx.)</dt><dd id="o-tonnes">&ndash;</dd></div>
+<div><dt>In cubic yards</dt><dd id="o-yards">&ndash;</dd></div>
+<div><dt>If mixing yourself:</dt><dd></dd></div>
+<div><dt>Cement (25kg bags)</dt><dd id="o-cement">&ndash;</dd></div>
+<div><dt>Sharp sand</dt><dd id="o-sand">&ndash;</dd></div>
+<div><dt>20mm gravel</dt><dd id="o-gravel">&ndash;</dd></div>
+</dl><p class="out-note">Includes your wastage allowance. Hand-mix quantities are for a general-purpose 1:2:4 mix (roughly C20). Footing depths and concrete grade should come from your engineer or building control.</p><a class="btn-primary" href="/#contact">Get the full job measured</a></div></div></section>
+<section class="plain alt"><div class="container prose"><h2>How the numbers are worked out</h2>
+<p>Volume is length x width x depth, plus your wastage allowance. The ready-mix figure is rounded up to the next 0.25&nbsp;m³. Many suppliers have a minimum load or charge a part-load fee under about 3&nbsp;m³, so check before you book.</p>
+<p>For a 1:2:4 mix, each cubic metre of finished concrete takes roughly 320&nbsp;kg of cement (13 bags), 0.7 tonnes of sharp sand and 1.3 tonnes of 20mm gravel. You can use about 2 tonnes of all-in ballast instead of the separate sand and gravel.</p>
+<h3>Typical depths</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Use</th><th class="num">Typical depth</th></tr></thead><tbody>
+<tr><th>Garden shed base</th><td class="num">75&ndash;100mm</td></tr>
+<tr><th>Ground-bearing floor slab</th><td class="num">100&ndash;150mm</td></tr>
+<tr><th>Driveway</th><td class="num">100&ndash;150mm</td></tr>
+<tr><th>Basement floor slab</th><td class="num">Often 150&ndash;250mm, reinforced</td></tr>
+<tr><th>Trench-fill footing (extension)</th><td class="num">Often 1&ndash;1.5m deep, 600mm wide</td></tr>
+</tbody></table></div>
+<p>These are only rules of thumb. Footing depth depends on the ground, nearby trees and drains, and is set by your engineer or building control. For footings, the <a href="/calculators/footings">footings calculator</a> also works out the digging and spoil.</p>
+<h2>How much concrete do I need? Worked examples</h2>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Job</th><th>Size</th><th class="num">Concrete (incl. 5% waste)</th></tr></thead><tbody>
+<tr><th>Shed base</th><td>2.4m x 1.8m x 100mm</td><td class="num">0.45 m³</td></tr>
+<tr><th>Patio or garden slab</th><td>4m x 4m x 100mm</td><td class="num">1.68 m³</td></tr>
+<tr><th>Extension floor slab</th><td>5m x 4m x 150mm</td><td class="num">3.15 m³</td></tr>
+<tr><th>Single garage base</th><td>6m x 3m x 150mm</td><td class="num">2.84 m³</td></tr>
+<tr><th>Extension trench-fill footings</th><td>12m run x 0.6m x 1m</td><td class="num">7.56 m³</td></tr>
+</tbody></table></div>
+<p>As a quick check: every 1&nbsp;m² of slab at 100mm thick is 0.1&nbsp;m³ of concrete. At 150mm it is 0.15&nbsp;m³. One cubic metre of concrete weighs about 2.4 tonnes.</p>
+<h2>Concrete slab calculator</h2>
+<p>For a slab, choose <em>Slab, patio or driveway</em> and enter the length, width and finished thickness. If the slab sits on hardcore, measure the depth of concrete only, not the hardcore. Thicken the edges by hand and add about 10% rather than 5% if the ground is uneven, because the concrete fills every dip.</p>
+<p>A ground-bearing floor slab in an extension is usually 100&ndash;150mm of concrete on a damp-proof membrane, insulation and compacted hardcore. Driveways for cars are normally 100mm on a good sub-base, or 150mm where heavier vehicles will use them.</p>
+<h2>Shed base calculator</h2>
+<p>Most garden sheds sit on a 75&ndash;100mm concrete base over 75&ndash;100mm of compacted hardcore. Make the base about 50mm bigger than the shed floor on each side so rainwater runs off rather than under it. A typical 8 x 6ft shed (about 2.4m x 1.8m) needs just under half a cubic metre at 100mm, which is around 6 bags of cement with sand and gravel, or roughly 45 bags of 25kg ready-to-use concrete mix. That is usually too small for a ready-mix lorry, so most people mix it by hand or use a mini-mix supplier.</p>
+<h2>Concrete for a basement</h2>
+<p>A basement floor is normally a reinforced slab of 150&ndash;250mm, and the walls are often reinforced concrete too. Both are designed by a structural engineer, who sets the thickness, grade (often C28/35 or above) and steel. Use the <em>Basement floor slab</em> option to get the slab volume, then work out each wall as length x height x thickness and add them together. Basements are usually poured with a concrete pump, and the pump hire can cost as much as the concrete on a small pour.</p>
+<h2>Ordering ready-mix concrete</h2>
+<p>There are two main ways to buy ready-mix:</p>
+<ul><li><strong>Drum lorry (pre-mixed).</strong> Batched at the plant to the volume you order. A full load is usually 6&ndash;8&nbsp;m³, and small orders often carry a part-load charge. Order to the nearest 0.25&nbsp;m³ and make sure you have your wastage in the figure.</li><li><strong>Volumetric or on-site mixer.</strong> The lorry carries the cement, sand and stone separately and mixes on your drive. You pay for what is actually used, so it suits jobs where the volume is hard to pin down, like footings in uneven ground.</li></ul>
+<p>Tell the supplier the grade you need. As a guide, C20 suits shed bases and garden slabs, C25 house floor slabs and paths, C30 driveways, and GEN or FND mixes footings. Your engineer or building control will confirm what your job needs.</p>
+<h2>Common questions</h2><h3>How much concrete do I need for a 10m² slab?</h3><p>At 100mm thick, a 10m² slab needs 1m³ of concrete, or about 1.05m³ with 5% wastage. At 150mm thick it needs 1.5m³, or about 1.6m³ with wastage.</p><h3>How do I calculate concrete in cubic metres?</h3><p>Multiply the length by the width by the depth, all in metres. A 4m x 3m slab at 100mm (0.1m) deep is 4 x 3 x 0.1 = 1.2m³. Add 5 to 10% for wastage and uneven ground.</p><h3>How many bags of cement for 1m³ of concrete?</h3><p>For a general-purpose 1:2:4 mix, about 13 bags of 25kg cement, with roughly 0.7 tonnes of sharp sand and 1.3 tonnes of 20mm gravel, or about 2 tonnes of all-in ballast.</p><h3>What is a yard of concrete in m³?</h3><p>One cubic yard is about 0.76m³, and one cubic metre is about 1.31 cubic yards. UK suppliers sell ready-mix by the cubic metre.</p><h3>How thick should a shed base be?</h3><p>For most garden sheds, 75 to 100mm of concrete on 75 to 100mm of compacted hardcore. Use the thicker end for large or heavy sheds and workshops.</p><h3>Is it cheaper to mix concrete yourself or order ready-mix?</h3><p>For small jobs under about 1m³, mixing by hand or with a hired mixer is usually cheaper. Above that, ready-mix normally works out cheaper once you allow for labour, and it gives a more consistent pour.</p>
+</div></section><section class="photo-band"><picture><source media="(max-width:700px)" srcset="/img/cta-m.webp"><img src="/img/cta.webp" alt="" width="1920" height="840" loading="lazy"></picture><div class="wrap"><div><h2>Need the whole job measured?</h2><p>Calculators give a quick figure. For a full measured and priced estimate from your drawings, send them over. Fees from £120, returned in 3 to 5 working days.</p></div><a class="btn btn-white" href="/quote">Request a quote</a></div></section></main><footer class="site-footer"><div class="wrap"><div class="foot"><div><a href="/" class="logo" aria-label="TheGo2Guys home"><span class="logo-mark" aria-hidden="true">G2G</span><span class="logo-text"><span class="logo-word">TheGo2Guys</span><small>Construction estimating</small></span></a><p>Construction estimating for builders and specialist contractors. Based in Liverpool, working across the UK.</p><p><a class="big" href="tel:01516621274">0151 662 1274</a><br><a href="mailto:hello@thego2guys.uk">hello@thego2guys.uk</a></p></div><div><h2>Services</h2><ul><li><a href="/services/material-takeoffs">Material takeoffs</a></li><li><a href="/services/bills-of-quantities">Bills of quantities</a></li><li><a href="/services/tender-pricing">Tender pricing</a></li><li><a href="/services/specialist-packages">M&amp;E and specialist packages</a></li><li><a href="/#pricing">Fees</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/guides">Cost guides</a></li><li><a href="/calculators">Calculators</a></li><li><a href="/refer">Refer a builder</a></li><li><a href="/quote">Request a quote</a></li></ul></div></div><div class="foot-base"><span>&copy; 2026 TheGo2Guys</span><span><a href="/terms">Terms</a> &nbsp; <a href="/privacy">Privacy</a> &nbsp; <a href="/credits">Photo credits</a></span></div></div></footer><script src="/script.js"></script><script src="/fx.js" defer></script><script>(function() {
+      function num(id) {
+        var v = parseFloat(document.getElementById(id).value);
+        return isFinite(v) && v > 0 ? v : 0;
+      }
+      __name(num, "num");
+      function set(id, t) {
+        document.getElementById(id).textContent = t;
+      }
+      __name(set, "set");
+      function fmt(n, dp) {
+        return n.toLocaleString("en-GB", { minimumFractionDigits: dp || 0, maximumFractionDigits: dp || 0 });
+      }
+      __name(fmt, "fmt");
+      var shape = document.getElementById("shape");
+      function labels() {
+        var trench = shape.value === "trench";
+        set("len-hint", trench ? "Total run of trench." : "Length of the slab.");
+        set("wid-label", trench ? "Trench width (m)" : "Width (m)");
+      }
+      __name(labels, "labels");
+      function run() {
+        var vol = num("len") * num("wid") * num("dep") / 1e3 * (1 + num("waste") / 100);
+        set("o-vol", fmt(vol, 2) + " m\xB3");
+        set("o-order", fmt(Math.ceil(vol * 4 - 1e-9) / 4, 2) + " m\xB3");
+        set("o-tonnes", fmt(vol * 2.4, 2) + " t");
+        set("o-yards", fmt(vol * 1.308, 2) + " yd\xB3");
+        set("o-cement", fmt(Math.ceil(vol * 13 - 1e-9)));
+        set("o-sand", fmt(vol * 0.7, 2) + " t");
+        set("o-gravel", fmt(vol * 1.3, 2) + " t");
+      }
+      __name(run, "run");
+      shape.addEventListener("change", function() {
+        var PRESET = { slab: [4, 4, 150], shed: [2.4, 1.8, 100], basement: [6, 5, 200], trench: [12, 0.6, 1e3] };
+        var p = PRESET[shape.value];
+        document.getElementById("len").value = p[0];
+        document.getElementById("wid").value = p[1];
+        document.getElementById("dep").value = p[2];
+        labels();
+        run();
+      });
+      document.getElementById("calc").addEventListener("input", run);
+      labels();
+      run();
+    })();</script></body></html>

@@ -2,6 +2,13 @@ name = "thego2guys-site"
 main = "src/index.js"
 compatibility_date = "2026-09-01"
 
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = true
+
 [[r2_buckets]]
 binding = "Files"
 bucket_name = "thego2guys-files"

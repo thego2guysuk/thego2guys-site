@@ -1,0 +1,2 @@
+/insights /resources 301
+/insights/* /resources 301
