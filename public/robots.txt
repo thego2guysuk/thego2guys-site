@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /files/
+
+Sitemap: https://thego2guys.uk/sitemap.xml

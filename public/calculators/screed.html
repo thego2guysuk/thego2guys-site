@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Screed Calculator UK: Sand and Cement or Liquid Screed | TheGo2Guys</title><meta name="description" content="How much screed do you need? Enter the floor size and depth to get bags of cement and tonnes of sharp sand, or m³ of liquid screed, plus insulation boards and DPM for the floor."><link rel="canonical" href="https://thego2guys.uk/calculators/screed"><meta property="og:title" content="Screed Calculator UK: Sand and Cement or Liquid Screed | TheGo2Guys"><meta property="og:description" content="How much screed do you need? Enter the floor size and depth to get bags of cement and tonnes of sharp sand, or m³ of liquid screed, plus insulation boards and DPM for the floor."><meta property="og:url" content="https://thego2guys.uk/calculators/screed"><meta property="og:type" content="website"><meta property="og:site_name" content="TheGo2Guys"><meta property="og:image" content="https://thego2guys.uk/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1f4636"><link rel="preload" href="/fonts/libre-caslon-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" type="image/png" sizes="180x180" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/styles.css"><script>document.documentElement.className="js";window.__name=window.__name||function(f){return f}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much screed do I need per m²?","acceptedAnswer":{"@type":"Answer","text":"At 65mm thick, each m² of floor needs 0.065m³ of screed. A 20m² extension floor at 65mm is 1.3m³, or about 1.37m³ with 5% wastage. For a 1:4 sand and cement screed that is around 21 bags of cement and 2.3 tonnes of sharp sand."}},{"@type":"Question","name":"How thick should a floor screed be?","acceptedAnswer":{"@type":"Answer","text":"A sand and cement screed laid on insulation (a floating screed) should be at least 65mm in a house, and is often 75mm over underfloor heating. A screed bonded straight to the slab can be thinner, around 25&ndash;40mm. Liquid anhydrite screeds can go down to about 35&ndash;40mm floating, depending on the product."}},{"@type":"Question","name":"How many bags of cement for 1m³ of screed?","acceptedAnswer":{"@type":"Answer","text":"For a 1:4 cement to sharp sand mix, about 15 or 16 bags of 25kg cement and 1.7 tonnes of sharp sand per m³ of laid screed. Semi-dry screed bulks down a lot when it is compacted, which is why it uses more dry material than you might expect."}},{"@type":"Question","name":"Is liquid screed better than sand and cement?","acceptedAnswer":{"@type":"Answer","text":"Liquid screed goes down faster, can be thinner and gives a flatter finish, which suits underfloor heating. It usually costs more per m³, needs a minimum order, and has to dry properly before floor finishes go down. Sand and cement is cheaper on small areas and can be laid by hand."}}]}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap bar"><a href="/" class="logo" aria-label="TheGo2Guys home"><span class="logo-mark" aria-hidden="true">G2G</span><span class="logo-text"><span class="logo-word">TheGo2Guys</span><small>Construction estimating</small></span></a><ul class="nav-links" id="navLinks"><li><a href="/#services">Services</a></li><li><a href="/#recent">Selected work</a></li><li><a href="/#pricing">Fees</a></li><li><a href="/resources">Resources</a></li><li><a href="/about">About</a></li><li><a href="tel:01516621274">0151 662 1274</a></li><li><a href="/quote" class="nav-cta">Request a quote</a></li></ul><button class="menu-btn" type="button" aria-controls="navLinks" onclick="document.getElementById('navLinks').classList.toggle('open')">Menu</button></div></header><main id="main"><section class="page-hero"><div class="container"><p class="crumbs"><a href="/">Home</a> / <a href="/calculators">Calculators</a> / <a href="/calculators/screed">Screed</a></p><h1>Screed calculator</h1><p class="lede">Sand and cement or liquid screed for a floor, with the insulation boards and membrane that go under it.</p></div></section><section class="plain"><div class="container tool-grid"><form class="calc" id="calc" onsubmit="return false"><h2>Your floor</h2>
+<div class="form-row"><div class="form-group"><label for="len">Floor length (m)</label><input id="len" type="number" inputmode="decimal" min="0" step="0.01" value="5"></div><div class="form-group"><label for="wid">Floor width (m)</label><input id="wid" type="number" inputmode="decimal" min="0" step="0.01" value="4"></div></div>
+<div class="form-group"><label for="area">Or enter a total area (m²)</label><input id="area" type="number" inputmode="decimal" min="0" step="0.1" placeholder="Leave blank to use the floor sizes"></div>
+<div class="form-row"><div class="form-group"><label for="type">Screed</label><select id="type"><option value="sc">Sand and cement, 1:4</option><option value="liq">Liquid (anhydrite)</option></select></div><div class="form-group"><label for="dep">Screed depth (mm)</label><input id="dep" type="number" inputmode="decimal" min="0" step="5" value="65"></div></div>
+<div class="form-row"><div class="form-group"><label for="ins">Insulation under the screed</label><select id="ins"><option value="1">PIR boards, 2400 x 1200</option><option value="0">None</option></select></div><div class="form-group"><label for="waste">Wastage (%)</label><input id="waste" type="number" inputmode="decimal" min="0" max="50" step="1" value="5"></div></div>
+</form>
+<div class="calc-out" aria-live="polite"><h2>You'll need about</h2><dl class="out-list">
+<div><dt>Floor area</dt><dd id="o-area">&ndash;</dd></div>
+<div class="big"><dt>Screed volume</dt><dd id="o-vol">&ndash;</dd></div>
+<div id="r-cem"><dt>Cement (25kg bags)</dt><dd id="o-cem">&ndash;</dd></div>
+<div id="r-sand"><dt>Sharp sand</dt><dd id="o-sand">&ndash;</dd></div>
+<div id="r-liq"><dt>Liquid screed to order</dt><dd id="o-liq">&ndash;</dd></div>
+<div id="r-ins"><dt>Insulation boards</dt><dd id="o-ins">&ndash;</dd></div>
+<div><dt>Membrane (incl. laps)</dt><dd id="o-dpm">&ndash;</dd></div>
+<div><dt>Perimeter edge strip</dt><dd id="o-edge">&ndash;</dd></div>
+</dl><p class="out-note" id="o-warn"></p><p class="out-note">Includes your wastage allowance on the screed. Insulation thickness and screed depth come from your drawings or building control; the calculator counts boards, not thickness.</p><a class="btn-primary" href="/quote">Get the full job measured</a></div></div></section>
+<section class="plain alt"><div class="container prose"><h2>How the numbers are worked out</h2>
+<ul><li><strong>Screed volume</strong> is floor area x depth, plus wastage.</li><li><strong>Sand and cement</strong> at 1:4: the laid volume is increased by a third to allow for the semi-dry mix compacting down, then split one part cement (1,440kg/m³) to four parts sharp sand (1.6 tonnes/m³). That works out at about 15&ndash;16 bags of cement and 1.7 tonnes of sand per m³.</li><li><strong>Liquid screed</strong> is ordered by the m³ and rounded up here to the next 0.25m³. Most suppliers have a minimum order, often around 3m³, and charge for the pump.</li><li><strong>Insulation</strong> is the floor area plus 5% for cutting, in 2.88m² boards.</li><li><strong>Membrane</strong> is the floor area plus 15% for laps and turning up at the walls.</li><li><strong>Edge strip</strong> is the room perimeter. It isn't shown if you enter a total area instead of sizes.</li></ul>
+<h2>A typical extension floor</h2>
+<p>A ground floor in a new extension is usually built up like this, from the bottom:</p>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Layer</th><th class="num">Typical thickness</th></tr></thead><tbody>
+<tr><th>Compacted hardcore</th><td class="num">150mm</td></tr>
+<tr><th>Sand blinding</th><td class="num">25&ndash;50mm</td></tr>
+<tr><th>Damp-proof membrane</th><td class="num">1200 gauge</td></tr>
+<tr><th>Concrete slab</th><td class="num">100&ndash;150mm</td></tr>
+<tr><th>PIR insulation</th><td class="num">Often 100&ndash;150mm</td></tr>
+<tr><th>Separating layer (polythene)</th><td class="num">&ndash;</td></tr>
+<tr><th>Screed</th><td class="num">65&ndash;75mm</td></tr>
+</tbody></table></div>
+<p>Use the <a href="/calculators/concrete">concrete calculator</a> for the slab. The insulation thickness needed to meet Building Regulations depends on the product and the size of the floor, so take it from your drawings.</p>
+<h2>Matching the existing floor level</h2>
+<p>On an extension, the finished floor normally has to line up with the floor in the house. Work down from that level: floor finish, screed, insulation, slab, then hardcore. If the existing floor is low, it is usually the insulation or the hardcore that has to give, not the screed, because a floating screed thinner than about 65mm is likely to crack.</p>
+<h2>Common questions</h2><h3>How much screed do I need per m²?</h3><p>At 65mm thick, each m² of floor needs 0.065m³ of screed. A 20m² extension floor at 65mm is 1.3m³, or about 1.37m³ with 5% wastage. For a 1:4 sand and cement screed that is around 21 bags of cement and 2.3 tonnes of sharp sand.</p><h3>How thick should a floor screed be?</h3><p>A sand and cement screed laid on insulation (a floating screed) should be at least 65mm in a house, and is often 75mm over underfloor heating. A screed bonded straight to the slab can be thinner, around 25&ndash;40mm. Liquid anhydrite screeds can go down to about 35&ndash;40mm floating, depending on the product.</p><h3>How many bags of cement for 1m³ of screed?</h3><p>For a 1:4 cement to sharp sand mix, about 15 or 16 bags of 25kg cement and 1.7 tonnes of sharp sand per m³ of laid screed. Semi-dry screed bulks down a lot when it is compacted, which is why it uses more dry material than you might expect.</p><h3>Is liquid screed better than sand and cement?</h3><p>Liquid screed goes down faster, can be thinner and gives a flatter finish, which suits underfloor heating. It usually costs more per m³, needs a minimum order, and has to dry properly before floor finishes go down. Sand and cement is cheaper on small areas and can be laid by hand.</p>
+</div></section><section class="photo-band"><picture><source media="(max-width:700px)" srcset="/img/cta-m.webp"><img src="/img/cta.webp" alt="" width="1920" height="840" loading="lazy"></picture><div class="wrap"><div><h2>Need the whole job measured?</h2><p>Calculators give a quick figure. For a full measured and priced estimate from your drawings, send them over. Fees from £120, returned in 3 to 5 working days.</p></div><a class="btn btn-white" href="/quote">Request a quote</a></div></section></main><footer class="site-footer"><div class="wrap"><div class="foot"><div><a href="/" class="logo" aria-label="TheGo2Guys home"><span class="logo-mark" aria-hidden="true">G2G</span><span class="logo-text"><span class="logo-word">TheGo2Guys</span><small>Construction estimating</small></span></a><p>Construction estimating for builders and specialist contractors. Based in Liverpool, working across the UK.</p><p><a class="big" href="tel:01516621274">0151 662 1274</a><br><a href="mailto:hello@thego2guys.uk">hello@thego2guys.uk</a></p></div><div><h2>Services</h2><ul><li><a href="/services/material-takeoffs">Material takeoffs</a></li><li><a href="/services/bills-of-quantities">Bills of quantities</a></li><li><a href="/services/tender-pricing">Tender pricing</a></li><li><a href="/services/specialist-packages">M&amp;E and specialist packages</a></li><li><a href="/#pricing">Fees</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/guides">Cost guides</a></li><li><a href="/calculators">Calculators</a></li><li><a href="/refer">Refer a builder</a></li><li><a href="/quote">Request a quote</a></li></ul></div></div><div class="foot-base"><span>&copy; 2026 TheGo2Guys</span><span><a href="/terms">Terms</a> &nbsp; <a href="/privacy">Privacy</a> &nbsp; <a href="/credits">Photo credits</a></span></div></div></footer><script src="/script.js"></script><script src="/fx.js" defer></script><script>(function() {
+      function num(id) {
+        var v = parseFloat(document.getElementById(id).value);
+        return isFinite(v) && v > 0 ? v : 0;
+      }
+      __name(num, "num");
+      function set(id, t) {
+        document.getElementById(id).textContent = t;
+      }
+      __name(set, "set");
+      function show(id, on) {
+        document.getElementById(id).style.display = on ? "" : "none";
+      }
+      __name(show, "show");
+      function fmt(n, dp) {
+        return n.toLocaleString("en-GB", { minimumFractionDigits: dp || 0, maximumFractionDigits: dp || 0 });
+      }
+      __name(fmt, "fmt");
+      function run() {
+        var L = num("len"), W = num("wid"), typed = num("area");
+        var area = typed || L * W;
+        var liq = document.getElementById("type").value === "liq";
+        var ins = document.getElementById("ins").value === "1";
+        var d = num("dep");
+        var vol = area * d / 1e3 * (1 + num("waste") / 100);
+        var dry = vol * 1.33;
+        set("o-area", fmt(area, 2) + " m\xB2");
+        set("o-vol", fmt(vol, 2) + " m\xB3");
+        set("o-cem", fmt(Math.ceil(dry / 5 * 1440 / 25 - 1e-9)));
+        set("o-sand", fmt(dry * 4 / 5 * 1.6, 2) + " t");
+        set("o-liq", fmt(Math.ceil(vol * 4 - 1e-9) / 4, 2) + " m\xB3");
+        set("o-ins", fmt(Math.ceil(area * 1.05 / 2.88 - 1e-9)) + " boards");
+        set("o-dpm", fmt(area * 1.15, 1) + " m\xB2");
+        set("o-edge", typed ? "\u2013" : fmt(2 * (L + W), 2) + " m");
+        show("r-cem", !liq);
+        show("r-sand", !liq);
+        show("r-liq", liq);
+        show("r-ins", ins);
+        var min = liq ? 35 : ins ? 65 : 25;
+        set("o-warn", d > 0 && d < min ? "Warning: " + d + "mm is thinner than the usual minimum of about " + min + "mm for this type of screed" + (ins && !liq ? " laid on insulation" : "") + "." : "");
+      }
+      __name(run, "run");
+      document.getElementById("calc").addEventListener("input", run);
+      document.getElementById("calc").addEventListener("change", run);
+      run();
+    })();</script></body></html>
